@@ -27,7 +27,6 @@ int main(int argc, char* argv[])
     }
     const std::string modele = argv[1];
 
-    // La fabrique choisie ici détermine tous les composants de la machine.
     std::unique_ptr<FabriqueMachine> fabrique;
     if (modele == "compact") {
         fabrique = std::make_unique<FabriqueCompact>();

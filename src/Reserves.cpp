@@ -66,12 +66,7 @@ void Reserves::afficher() const
 
 Reserve& Reserves::trouver(const std::string& cle)
 {
-    for (auto& [nom, reserve] : reserves_) {
-        if (nom == cle) {
-            return reserve;
-        }
-    }
-    throw std::out_of_range("Réserve inconnue : " + cle);
+    return const_cast<Reserve&>(static_cast<const Reserves&>(*this).trouver(cle));
 }
 
 const Reserve& Reserves::trouver(const std::string& cle) const

@@ -4,7 +4,7 @@
 
 #include <string>
 
-// Feuille du Composite : un seul changement de réglage.
+// Changement de réglage unitaire (feuille d'une routine).
 class CommandeElementaire : public CommandeReglage {
 public:
     // Texte de l'aperçu, ex. : « Sélectionner le thé noir. ».

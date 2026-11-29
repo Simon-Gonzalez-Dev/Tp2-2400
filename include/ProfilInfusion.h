@@ -13,10 +13,8 @@ struct ParametresInfusion {
     double dureeInfusion;    // s
 };
 
-// Patron Stratégie : un profil détermine les étapes et les paramètres de la
-// préparation d'un thé. Les opérations matérielles sont déléguées à la machine.
-// Patron Méthode gabarit : preparer() fixe le début et la fin de la
-// préparation; les sous-classes fournissent les étapes.
+// Profil d'infusion : définit les paramètres et l'enchaînement des étapes
+// d'une préparation (preparer() encadre executerEtapes()).
 class ProfilInfusion {
 public:
     explicit ProfilInfusion(ParametresInfusion parametres);

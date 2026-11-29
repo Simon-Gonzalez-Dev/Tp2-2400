@@ -2,8 +2,7 @@
 
 #include "ProfilInfusion.h"
 
-// Stratégie concrète : rincer les feuilles, puis les infuser.
-// Les feuilles sont dosées une seule fois et conservées après le rinçage.
+// Infusion précédée d'un rinçage (les feuilles sont dosées une seule fois).
 class InfusionAvecRincage : public ProfilInfusion {
 public:
     InfusionAvecRincage(ParametresInfusion parametres, double volumeRincage);

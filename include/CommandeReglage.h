@@ -4,8 +4,7 @@
 
 class IterateurCommandes;
 
-// Patron Commande : un changement de réglage exécutable et annulable.
-// Sert aussi de composant du patron Composite (voir Routine).
+// Changement de réglage exécutable et annulable (commande simple ou routine).
 class CommandeReglage {
 public:
     virtual ~CommandeReglage() = default;

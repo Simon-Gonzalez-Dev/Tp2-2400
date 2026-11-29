@@ -2,8 +2,8 @@
 
 class CommandeElementaire;
 
-// Patron Itérateur : parcourt les commandes élémentaires d'une commande de
-// réglage, dans leur ordre d'exécution, sans exposer sa structure interne.
+// Parcourt les commandes élémentaires d'une commande de réglage dans l'ordre
+// d'exécution sans exposer la structure interne de Routine.
 class IterateurCommandes {
 public:
     virtual ~IterateurCommandes() = default;

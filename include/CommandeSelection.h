@@ -7,7 +7,6 @@
 
 class Reglages;
 
-// Commande concrète : sélectionner le thé à préparer.
 class CommandeSelection : public CommandeElementaire {
 public:
     CommandeSelection(Reglages& reglages, std::string the);

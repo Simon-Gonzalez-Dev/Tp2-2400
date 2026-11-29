@@ -11,7 +11,7 @@ InfusionAvecRincage::InfusionAvecRincage(ParametresInfusion parametres, double v
 
 double InfusionAvecRincage::volumeEauTotal() const
 {
-    return volumeRincage_ + ProfilInfusion::volumeEauTotal();
+    return volumeRincage_ + parametres().volumeService;
 }
 
 void InfusionAvecRincage::executerEtapes(Machine& machine) const

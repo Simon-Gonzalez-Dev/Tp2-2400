@@ -6,8 +6,7 @@ class DistributeurEau;
 class DistributeurThe;
 class SystemeChauffage;
 
-// Patron Fabrique abstraite : crée une famille cohérente de composants
-// appartenant tous au même modèle de machine.
+// Fabrique abstraite créant les composants d'un même modèle de machine.
 class FabriqueMachine {
 public:
     virtual ~FabriqueMachine() = default;

@@ -31,16 +31,18 @@ PolyInfusion::~PolyInfusion() = default;
 
 void PolyInfusion::selectionner(const std::string& the)
 {
-    CommandeSelection commande(reglages_, the);
-    historique_.executer(commande.cloner());
-    std::cout << commande.confirmation() << '\n';
+    auto commande = std::make_unique<CommandeSelection>(reglages_, the);
+    const std::string confirmation = commande->confirmation();
+    historique_.executer(std::move(commande));
+    std::cout << confirmation << '\n';
 }
 
 void PolyInfusion::reglerPortions(int portions)
 {
-    CommandePortions commande(reglages_, portions);
-    historique_.executer(commande.cloner());
-    std::cout << commande.confirmation() << '\n';
+    auto commande = std::make_unique<CommandePortions>(reglages_, portions);
+    const std::string confirmation = commande->confirmation();
+    historique_.executer(std::move(commande));
+    std::cout << confirmation << '\n';
 }
 
 void PolyInfusion::appliquerRoutine(const std::string& nom)

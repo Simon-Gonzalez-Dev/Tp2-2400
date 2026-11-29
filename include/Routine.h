@@ -4,8 +4,7 @@
 
 #include <vector>
 
-// Patron Composite : regroupe des commandes de réglage, y compris d'autres
-// routines, et s'utilise comme une seule commande.
+// Regroupement ordonné de commandes de réglage (incluant d'autres routines).
 class Routine : public CommandeReglage {
 public:
     Routine() = default;

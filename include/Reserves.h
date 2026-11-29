@@ -8,8 +8,8 @@
 
 class ObservateurReserves;
 
-// Patron Observateur (sujet) : ensemble des réserves de la machine.
-// Les observateurs abonnés sont avertis dès qu'une réserve franchit son seuil.
+// Ensemble des réserves de la machine; notifie ses observateurs lors d'un
+// franchissement de seuil.
 class Reserves {
 public:
     static const std::string kEau;

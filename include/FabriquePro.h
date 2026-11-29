@@ -2,7 +2,6 @@
 
 #include "FabriqueMachine.h"
 
-// Fabrique concrète : composants du modèle Pro.
 class FabriquePro : public FabriqueMachine {
 public:
     std::unique_ptr<SystemeChauffage> creerChauffage() const override;

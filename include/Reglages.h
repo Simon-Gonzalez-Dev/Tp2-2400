@@ -3,7 +3,7 @@
 #include <optional>
 #include <string>
 
-// Configuration courante de la machine (récepteur des commandes de réglage).
+// Configuration courante de la machine.
 class Reglages {
 public:
     const std::optional<std::string>& the() const { return the_; }

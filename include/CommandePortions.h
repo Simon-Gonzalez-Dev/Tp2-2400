@@ -4,7 +4,6 @@
 
 class Reglages;
 
-// Commande concrète : régler le nombre de portions à préparer.
 class CommandePortions : public CommandeElementaire {
 public:
     CommandePortions(Reglages& reglages, int portions);

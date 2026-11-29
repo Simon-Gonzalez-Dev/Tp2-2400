@@ -2,7 +2,6 @@
 
 #include "FabriqueMachine.h"
 
-// Fabrique concrète : composants du modèle Compact.
 class FabriqueCompact : public FabriqueMachine {
 public:
     std::unique_ptr<SystemeChauffage> creerChauffage() const override;

@@ -15,9 +15,7 @@ class CommandeReglage;
 class FabriqueMachine;
 class ProfilInfusion;
 
-// Patron Façade : point d'entrée unique de la console vers le système.
-// Assemble la machine, les réserves, les notifications, les profils
-// d'infusion, les réglages et les routines prédéfinies.
+// Point d'entrée principal entre la console et le reste du système (Façade).
 class PolyInfusion {
 public:
     explicit PolyInfusion(const FabriqueMachine& fabrique);

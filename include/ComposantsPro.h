@@ -4,7 +4,7 @@
 #include "DistributeurThe.h"
 #include "SystemeChauffage.h"
 
-// Famille de composants du modèle Pro.
+// Composants du modèle Pro.
 
 class ChauffagePro : public SystemeChauffage {
 protected:
