@@ -10,18 +10,13 @@ class ProfilInfusion;
 class Reserves;
 class SystemeChauffage;
 
-// Machine à thé : assemble les composants d'un modèle et coordonne la
-// préparation. Elle ne connaît ni le modèle concret ni le profil concret.
 class Machine {
 public:
     Machine(const FabriqueMachine& fabrique, Reserves& reserves);
     ~Machine();
 
-    // Prépare les portions demandées. Refuse, sans rien consommer, si les
-    // réserves ne couvrent pas l'ensemble des portions (pertes incluses).
     bool preparer(const ProfilInfusion& profil, int portions);
 
-    // Opérations matérielles utilisées par les profils d'infusion.
     void chaufferEau(double temperature, const std::string& objet = "");
     void verserEau(double volumeMl);
     void doserThe(const std::string& the, double grammes);

@@ -4,15 +4,14 @@
 
 #include <vector>
 
-// Regroupement ordonné de commandes de réglage (incluant d'autres routines).
 class Routine : public CommandeReglage {
 public:
     Routine() = default;
 
     void ajouter(std::unique_ptr<CommandeReglage> commande);
 
-    void executer() override;   // dans l'ordre prévu
-    void annuler() override;    // dans l'ordre inverse
+    void executer() override;
+    void annuler() override;
     std::unique_ptr<CommandeReglage> cloner() const override;
     std::unique_ptr<IterateurCommandes> creerIterateur() const override;
 

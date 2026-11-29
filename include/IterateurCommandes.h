@@ -2,8 +2,6 @@
 
 class CommandeElementaire;
 
-// Parcourt les commandes élémentaires d'une commande de réglage dans l'ordre
-// d'exécution sans exposer la structure interne de Routine.
 class IterateurCommandes {
 public:
     virtual ~IterateurCommandes() = default;

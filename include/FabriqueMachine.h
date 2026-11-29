@@ -6,7 +6,6 @@ class DistributeurEau;
 class DistributeurThe;
 class SystemeChauffage;
 
-// Fabrique abstraite créant les composants d'un même modèle de machine.
 class FabriqueMachine {
 public:
     virtual ~FabriqueMachine() = default;

@@ -4,8 +4,6 @@
 #include "DistributeurThe.h"
 #include "SystemeChauffage.h"
 
-// Composants du modèle Pro.
-
 class ChauffagePro : public SystemeChauffage {
 protected:
     double degresParSeconde() const override { return 10.0; }

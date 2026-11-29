@@ -2,7 +2,6 @@
 
 #include "ProfilInfusion.h"
 
-// Infusion précédée d'un rinçage (les feuilles sont dosées une seule fois).
 class InfusionAvecRincage : public ProfilInfusion {
 public:
     InfusionAvecRincage(ParametresInfusion parametres, double volumeRincage);
@@ -13,5 +12,5 @@ protected:
     void executerEtapes(Machine& machine) const override;
 
 private:
-    double volumeRincage_;   // mL
+    double volumeRincage_;
 };

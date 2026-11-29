@@ -3,7 +3,6 @@
 #include <optional>
 #include <string>
 
-// Configuration courante de la machine.
 class Reglages {
 public:
     const std::optional<std::string>& the() const { return the_; }
@@ -15,6 +14,6 @@ public:
     void afficher() const;
 
 private:
-    std::optional<std::string> the_;   // aucun thé sélectionné au démarrage
+    std::optional<std::string> the_;
     int portions_ = 1;
 };

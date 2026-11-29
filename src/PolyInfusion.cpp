@@ -13,7 +13,6 @@
 PolyInfusion::PolyInfusion(const FabriqueMachine& fabrique)
     : machine_(fabrique, reserves_)
 {
-    // Paramètres : thé, feuilles (g), volume servi (mL), température (°C), infusion (s).
     ajouterProfil(std::make_unique<InfusionDirecte>(
         ParametresInfusion{"vert", 5.0, 250.0, 80.0, 120.0}));
     ajouterProfil(std::make_unique<InfusionDirecte>(
@@ -51,7 +50,6 @@ void PolyInfusion::appliquerRoutine(const std::string& nom)
     if (routine == nullptr) {
         return;
     }
-    // Une copie par exécution : chaque exécution s'annule indépendamment.
     historique_.executer(routine->cloner());
 
     for (auto it = routine->creerIterateur(); it->aSuivant();) {
@@ -133,7 +131,6 @@ void PolyInfusion::ajouterProfil(std::unique_ptr<ProfilInfusion> profil)
     profils_[the] = std::move(profil);
 }
 
-// Les routines sont seulement construites ici : aucune commande n'est exécutée.
 void PolyInfusion::construireRoutines()
 {
     auto solo = std::make_unique<Routine>();
@@ -144,7 +141,6 @@ void PolyInfusion::construireRoutines()
     duo->ajouter(std::make_unique<CommandeSelection>(reglages_, "noir"));
     duo->ajouter(std::make_unique<CommandePortions>(reglages_, 2));
 
-    // « matin » contient la sous-routine « duo », pas ses commandes élémentaires.
     auto matin = std::make_unique<Routine>();
     matin->ajouter(duo->cloner());
     matin->ajouter(std::make_unique<CommandeSelection>(reglages_, "oolong"));

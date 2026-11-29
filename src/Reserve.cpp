@@ -6,7 +6,6 @@
 #include <utility>
 
 namespace {
-// Tolérance pour les comparaisons de quantités décimales.
 constexpr double kTolerance = 1e-9;
 }
 

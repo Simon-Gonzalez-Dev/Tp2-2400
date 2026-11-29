@@ -4,8 +4,6 @@
 #include "DistributeurThe.h"
 #include "SystemeChauffage.h"
 
-// Composants du modèle Compact.
-
 class ChauffageCompact : public SystemeChauffage {
 protected:
     double degresParSeconde() const override { return 5.0; }

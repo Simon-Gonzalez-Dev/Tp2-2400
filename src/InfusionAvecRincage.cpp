@@ -18,14 +18,12 @@ void InfusionAvecRincage::executerEtapes(Machine& machine) const
 {
     const ParametresInfusion& p = parametres();
 
-    // Phase de rinçage.
     machine.chaufferEau(p.temperature, "de l’eau de rinçage");
     machine.verserEau(volumeRincage_);
     machine.doserThe(p.the, p.quantiteThe);
     machine.rincerFeuilles();
     machine.evacuerEauRincage();
 
-    // Phase d'infusion.
     machine.chaufferEau(p.temperature, "de l’eau de préparation");
     machine.verserEau(p.volumeService);
     infuserEtServir(machine);

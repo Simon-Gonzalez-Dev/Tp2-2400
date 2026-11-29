@@ -11,8 +11,6 @@ namespace {
 
 constexpr double kTemperatureInitiale = 20.0;
 
-// Affiche la consommation, puis la retire de la réserve (ce qui peut
-// déclencher une alerte immédiatement après).
 void consommer(Reserves& reserves, const std::string& cle, double quantite)
 {
     const Reserve& reserve = reserves.reserve(cle);
@@ -21,7 +19,7 @@ void consommer(Reserves& reserves, const std::string& cle, double quantite)
     reserves.retirer(cle, quantite);
 }
 
-} // namespace
+}
 
 void SystemeChauffage::chauffer(double temperatureCible, const std::string& objet) const
 {

@@ -4,7 +4,6 @@
 
 namespace {
 
-// Itérateur sur une seule commande élémentaire.
 class IterateurUnique : public IterateurCommandes {
 public:
     explicit IterateurUnique(const CommandeElementaire& commande) : commande_(commande) {}
@@ -22,7 +21,7 @@ private:
     bool consommee_ = false;
 };
 
-} // namespace
+}
 
 std::unique_ptr<IterateurCommandes> CommandeElementaire::creerIterateur() const
 {

@@ -15,25 +15,21 @@ class CommandeReglage;
 class FabriqueMachine;
 class ProfilInfusion;
 
-// Point d'entrée principal entre la console et le reste du système (Façade).
 class PolyInfusion {
 public:
     explicit PolyInfusion(const FabriqueMachine& fabrique);
     ~PolyInfusion();
 
-    // Réglages (opérations réversibles).
     void selectionner(const std::string& the);
     void reglerPortions(int portions);
     void appliquerRoutine(const std::string& nom);
     void annuler();
     void retablir();
 
-    // Consultation.
     void afficherConfiguration() const;
     void afficherApercu(const std::string& nom) const;
     void afficherReserves() const;
 
-    // Machine et réserves.
     void infuser();
     void remplirEau(double quantiteMl);
     void remplirThe(const std::string& the, double quantiteG);

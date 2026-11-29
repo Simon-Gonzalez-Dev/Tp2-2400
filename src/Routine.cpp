@@ -6,8 +6,6 @@
 
 namespace {
 
-// Parcourt, l'un après l'autre, les itérateurs des commandes d'une routine.
-// Les sous-routines sont ainsi parcourues en profondeur.
 class IterateurRoutine : public IterateurCommandes {
 public:
     explicit IterateurRoutine(std::vector<std::unique_ptr<IterateurCommandes>> iterateurs)
@@ -26,7 +24,6 @@ public:
     }
 
 private:
-    // Saute les itérateurs épuisés (ex. : une sous-routine vide).
     void avancer()
     {
         while (position_ < iterateurs_.size() && !iterateurs_[position_]->aSuivant()) {
@@ -38,7 +35,7 @@ private:
     std::size_t position_ = 0;
 };
 
-} // namespace
+}
 
 void Routine::ajouter(std::unique_ptr<CommandeReglage> commande)
 {
